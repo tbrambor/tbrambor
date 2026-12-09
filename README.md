@@ -69,13 +69,5 @@ I also teach at Columbia University, where I supervise graduate research and run
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b> Github Stats </b>
 
-<p align="left" style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://github-readme-stats.vercel.app/api?username=tbrambor&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&theme=vue&hide_border=true" alt="GitHub Stats" style="margin-right: 10px;" />
-  <img src="https://streak-stats.demolab.com/?user=tbrambor&theme=vue&hide_border=true" alt="GitHub Streak" />
-</p>
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=tbrambor&theme=vue&no-frame=true&row=1&column=6" alt="GitHub Trophies" width="80%" />
-  </a>
-</p>
+
